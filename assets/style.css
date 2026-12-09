@@ -21,7 +21,7 @@ input[type=text],textarea{width:100%;box-sizing:border-box;background:#16161a;co
 input[type=submit]{background:#10b981;color:#0e0e10;border:0;padding:10px 22px;font:inherit}
 .tbd{color:#5c5c64} .toc{line-height:1.6} h3{border-top:1px solid #26262b;padding-top:16px;margin-top:20px}
 h1,h2,h3{text-transform:lowercase}
-figure{margin:0 0 18px} figure img{margin:0 0 4px} figcaption{color:#8a8a92;font-size:12px;letter-spacing:-0.5px}
-.grid .photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 8px} .grid figure{margin:0} .grid figure img{aspect-ratio:1/1;object-fit:cover}
+figure{margin:0 0 18px;display:flex;align-items:flex-end;gap:4px} figure img{margin:0;min-width:0;flex:1} figcaption{order:-1;writing-mode:vertical-rl;transform:rotate(180deg);color:#8a8a92;font-size:12px;letter-spacing:-0.5px;line-height:1;white-space:nowrap}
+.grid .photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 8px} .grid figure{margin:0} .grid figure img{aspect-ratio:1/1;object-fit:cover;width:0}
 @media (max-width:600px){.grid .photos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:480px){.wrap{padding-top:28px}}
