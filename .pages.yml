@@ -43,7 +43,7 @@ content:
               - name: shape
                 label: Crop shape
                 type: select
-                description: Crops how the photo shows on the page. The full photo still shows when someone clicks to enlarge it.
+                description: Crops how the photo shows on the page. The full photo still shows when someone clicks to enlarge it. Use the crop tool to drag the photo into place.
                 options:
                   values:
                     - { value: original, label: "Original (no crop; square on the photos page)" }
@@ -51,19 +51,10 @@ content:
                     - { value: wide, label: "Wide (16:9)" }
                     - { value: tall, label: "Tall (4:5)" }
                     - { value: banner, label: "Banner (3:1)" }
-              - name: focus
-                label: Keep in frame
-                type: select
-                description: Which part of the photo to keep when it's cropped.
-                options:
-                  values:
-                    - { value: center, label: Center }
-                    - { value: top, label: Top }
-                    - { value: upper, label: Upper middle }
-                    - { value: lower, label: Lower middle }
-                    - { value: bottom, label: Bottom }
-                    - { value: left, label: Left }
-                    - { value: right, label: Right }
+              - name: crop
+                label: Crop position
+                type: string
+                description: "Paste the value from the crop tool (yoursite/crop.html), e.g. `50% 30% 1.4`. Leave blank to center the photo."
               - name: caption
                 label: Caption
                 type: text
