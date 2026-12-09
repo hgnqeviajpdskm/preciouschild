@@ -16,21 +16,37 @@ content:
         label: Page heading
         type: string
         required: true
-      - name: photos
-        label: Photos
+      - name: groups
+        label: Photo groups
+        description: Each group can have its own heading and caption. Leave the heading blank for photos without a subsection.
         type: object
         list: true
         fields:
-          - name: image
-            label: Photo
-            type: image
-          - name: credit
-            label: Photo by
+          - name: heading
+            label: Group heading
             type: string
-            description: Shown under the photo as "photo by ...". Leave blank to show "photo by ____".
-          - name: alt
-            label: Description for screen readers and search engines
-            type: string
+          - name: caption
+            label: Group caption
+            type: text
+          - name: photos
+            label: Photos
+            type: object
+            list: true
+            fields:
+              - name: image
+                label: Photo
+                type: image
+              - name: credit
+                label: Photo by
+                type: string
+                description: Shown beside the photo as "photo by ...". Leave blank to show "photo by ____".
+              - name: caption
+                label: Caption
+                type: text
+                description: Optional. Shown under the photo and in the enlarged view.
+              - name: alt
+                label: Description for screen readers and search engines
+                type: string
       - name: body
         label: Text
         type: rich-text
