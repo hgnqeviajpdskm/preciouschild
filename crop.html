@@ -47,8 +47,8 @@ sitemap: false
 const photos=[{% for pg in site.pages %}{% for g in pg.groups %}{% assign gi = forloop.index %}{% for ph in g.photos %}
 {page:{{ pg.title | jsonify }},file:{{ pg.path | jsonify }},group:{{ gi }},n:{{ forloop.index }},heading:{{ g.heading | default: "" | jsonify }},img:{{ ph.image | relative_url | jsonify }},shape:{{ ph.shape | default: "original" | jsonify }},crop:{{ ph.crop | default: "" | jsonify }},grid:{{ pg.name | jsonify }}=="photos.md"},{% endfor %}{% endfor %}{% endfor %}
 ];
-const shapes={original:null,square:1,wide:16/9,tall:4/5,banner:3};
-const labels={original:'original',square:'square',wide:'wide',tall:'tall',banner:'banner'};
+const shapes={original:null,square:1,wide:16/9,tall:4/5,cinema:2.35};
+const labels={original:'original',square:'square',wide:'wide',tall:'tall',cinema:'2.35:1'};
 const $=id=>document.getElementById(id);
 const pick=$('pick'),frame=$('frame'),img=$('img'),zoom=$('zoom'),val=$('val');
 let cur=null,shape='original',x=50,y=50,z=1;

@@ -50,7 +50,7 @@ content:
                     - { value: square, label: Square }
                     - { value: wide, label: "Wide (16:9)" }
                     - { value: tall, label: "Tall (4:5)" }
-                    - { value: banner, label: "Banner (3:1)" }
+                    - { value: cinema, label: "Cinema (2.35:1)" }
               - name: crop
                 label: Crop position
                 type: string
