@@ -1,0 +1,13 @@
+title: Precious Child
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: true
+exclude:
+  - README.md
+defaults:
+  - scope:
+      path: "pages"
+    values:
+      layout: default
+      permalink: /:basename:output_ext

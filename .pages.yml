@@ -1,0 +1,21 @@
+media:
+  input: assets/img
+  output: assets/img
+content:
+  - name: pages
+    label: Pages
+    type: collection
+    path: pages
+    filename: "{primary}.md"
+    operations: false
+    view:
+      fields: [title]
+      primary: title
+    fields:
+      - name: title
+        label: Page heading
+        type: string
+        required: true
+      - name: body
+        label: Text
+        type: rich-text

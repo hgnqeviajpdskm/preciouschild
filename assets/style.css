@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Cutive+Mono&display=swap");
+*{font-weight:400!important}
+body{background:#0e0e10;color:#cfcfd4;font-family:'Cutive Mono',"Courier New",Courier,monospace;font-size:17px;line-height:1.2;margin:0;padding:0 20px}
+p,li,blockquote,nav,form{letter-spacing:-1.5px}
+.wrap{max-width:660px;margin:0 auto;padding:32px 0 60px}
+header{padding-bottom:14px;border-bottom:1px solid #26262b;margin-bottom:20px}
+h1{font-family:'Major Mono Display',"Courier New",Courier,monospace;font-size:26px;margin:0 0 10px} h1 a,h1 a:visited{color:#e6dcff;text-decoration:none}
+nav a{text-decoration:none} .sep{color:#5c5c64;margin:0 4px 0 0} .it{white-space:nowrap} .toc .it:last-child .sep{display:none}
+nav a.here,nav a.here:visited{color:#e6dcff;border-bottom:1px solid #c9b3ff}
+h2{font-family:'Major Mono Display',"Courier New",Courier,monospace;font-size:20px;color:#c9b3ff;margin:0 0 16px}
+h3{font-family:'Major Mono Display',"Courier New",Courier,monospace;font-size:17px;color:#c9b3ff;margin:28px 0 8px}
+a{color:#10b981;text-underline-offset:3px} a:visited{color:#ff8fc8} a:hover{color:#e6dcff}
+p{margin:0 0 10px}
+main img{width:100%;height:auto;display:block;filter:grayscale(1);margin:0 0 18px;cursor:pointer}
+main img:hover,main img:focus,main img:active{filter:none;outline:none}
+
+ol,ul{padding-left:26px;margin:0 0 14px} li{margin:3px 0} li::marker{color:#5c5c64}
+blockquote{margin:0 0 20px;padding:2px 0 2px 18px;border-left:2px solid #10b981;color:#ececf0;font-size:19px}
+blockquote a{font-size:16px;text-decoration:none}
+input[type=text],textarea{width:100%;box-sizing:border-box;background:#16161a;color:#ececf0;border:1px solid #2e2e34;padding:10px;font:inherit}
+input[type=submit]{background:#10b981;color:#0e0e10;border:0;padding:10px 22px;font:inherit}
+.tbd{color:#5c5c64} .toc{line-height:1.6} h3{border-top:1px solid #26262b;padding-top:16px;margin-top:20px}
+h1,h2,h3{text-transform:lowercase}
+.grid main p{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px} .grid main p img{margin:0;aspect-ratio:1/1;object-fit:cover} .grid main p br{display:none}
+@media (max-width:600px){.grid main p{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.wrap{padding-top:28px}}
