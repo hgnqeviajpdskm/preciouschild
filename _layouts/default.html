@@ -10,8 +10,8 @@
 <div class="wrap">
 <header>
 <h1><a href="{{ '/' | relative_url }}">precious child</a></h1>
-{% assign nav = "bio,works,music,videos,music-videos,lyrics,photos,press,contact" | split: "," %}
-{% assign labels = "bio|major bodies of work|music|videos|music videos|lyrics|photos|press|contact" | split: "|" %}
+{% assign nav = "bio,works,music,videos,music-videos,film,lyrics,photos,press,contact" | split: "," %}
+{% assign labels = "bio|major bodies of work|music|videos|music videos|film|lyrics|photos|press|contact" | split: "|" %}
 <nav>{% for n in nav %}{% assign f = n | append: ".md" %}<span class="it"><a href="{{ n | append: '.html' | relative_url }}"{% if page.name == f %} class="here"{% endif %}>{{ labels[forloop.index0] }}</a>{% unless forloop.last %}&nbsp;<span class="sep">|</span>{% endunless %}</span> {% endfor %}</nav>
 </header>
 <main>
