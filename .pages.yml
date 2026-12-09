@@ -16,6 +16,21 @@ content:
         label: Page heading
         type: string
         required: true
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Photo
+            type: image
+          - name: credit
+            label: Photo by
+            type: string
+            description: Shown under the photo as "photo by ...". Leave blank to show "photo by ____".
+          - name: alt
+            label: Description for screen readers and search engines
+            type: string
       - name: body
         label: Text
         type: rich-text
