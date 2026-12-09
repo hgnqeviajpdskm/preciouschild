@@ -4,7 +4,7 @@
 {% if g.heading and g.heading != "" %}<h3>{{ g.heading | escape }}</h3>{% endif %}
 {% if g.caption and g.caption != "" %}<p class="gcap">{{ g.caption | escape | newline_to_br }}</p>{% endif %}
 <div class="photos">{% for ph in g.photos %}{% assign id = gi | append: "-" | append: forloop.index %}
-<figure id="p-{{ id }}"><div class="pic"><span class="credit">photo by {% if ph.credit and ph.credit != "" %}{{ ph.credit | escape }}{% else %}____{% endif %}</span><a href="#v-{{ id }}"><img src="{{ ph.image | relative_url }}" alt="{{ ph.alt | escape }}"></a></div>{% if ph.caption and ph.caption != "" %}<figcaption>{{ ph.caption | escape | newline_to_br }}</figcaption>{% endif %}</figure>{% endfor %}
+<figure id="p-{{ id }}"><div class="pic"><span class="credit">photo by {% if ph.credit and ph.credit != "" %}{{ ph.credit | escape }}{% else %}____{% endif %}</span><a href="#v-{{ id }}"><img class="shape-{{ ph.shape | default: 'original' }} focus-{{ ph.focus | default: 'center' }}" src="{{ ph.image | relative_url }}" alt="{{ ph.alt | escape }}"></a></div>{% if ph.caption and ph.caption != "" %}<figcaption>{{ ph.caption | escape | newline_to_br }}</figcaption>{% endif %}</figure>{% endfor %}
 </div>
 </section>{% endfor %}
 {% for g in page.groups %}{% assign gi = forloop.index %}{% for ph in g.photos %}{% assign id = gi | append: "-" | append: forloop.index %}

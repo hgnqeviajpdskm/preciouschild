@@ -40,6 +40,30 @@ content:
                 label: Photo by
                 type: string
                 description: Shown beside the photo as "photo by ...". Leave blank to show "photo by ____".
+              - name: shape
+                label: Crop shape
+                type: select
+                description: Crops how the photo shows on the page. The full photo still shows when someone clicks to enlarge it.
+                options:
+                  values:
+                    - { value: original, label: "Original (no crop; square on the photos page)" }
+                    - { value: square, label: Square }
+                    - { value: wide, label: "Wide (16:9)" }
+                    - { value: tall, label: "Tall (4:5)" }
+                    - { value: banner, label: "Banner (3:1)" }
+              - name: focus
+                label: Keep in frame
+                type: select
+                description: Which part of the photo to keep when it's cropped.
+                options:
+                  values:
+                    - { value: center, label: Center }
+                    - { value: top, label: Top }
+                    - { value: upper, label: Upper middle }
+                    - { value: lower, label: Lower middle }
+                    - { value: bottom, label: Bottom }
+                    - { value: left, label: Left }
+                    - { value: right, label: Right }
               - name: caption
                 label: Caption
                 type: text
