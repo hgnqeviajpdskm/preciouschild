@@ -62,6 +62,24 @@ content:
               - name: alt
                 label: Description for screen readers and search engines
                 type: string
+      - name: videos
+        label: Videos (music videos page)
+        description: Newest first. Drag to reorder.
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Video title
+            type: string
+          - name: link
+            label: Video link (YouTube etc.)
+            type: string
+          - name: image
+            label: Thumbnail image
+            type: image
+          - name: bts
+            label: BTS
+            type: rich-text
       - name: body
         label: Text
         type: rich-text

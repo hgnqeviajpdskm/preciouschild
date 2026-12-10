@@ -1,0 +1,8 @@
+{% comment %} Music video list: title, thumbnail linking to the video, then a BTS note. {% endcomment %}
+{% for v in page.videos %}
+<section class="mv">
+<h3>{{ v.title | escape }}</h3>
+{% if v.image and v.image != "" %}{% if v.link and v.link != "" %}<a class="mv-img" href="{{ v.link }}"><img src="{{ v.image | relative_url }}" alt="{{ v.title | escape }} (video)"></a>{% else %}<img src="{{ v.image | relative_url }}" alt="{{ v.title | escape }}">{% endif %}{% elsif v.link and v.link != "" %}<p><a href="{{ v.link }}">watch</a></p>{% endif %}
+<div class="bts"><span class="bts-tag">bts</span><div class="bts-text">{% if v.bts and v.bts != "" %}{{ v.bts | markdownify }}{% else %}<p class="tbd">(text to come)</p>{% endif %}</div></div>
+</section>
+{% endfor %}

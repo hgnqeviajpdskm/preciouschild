@@ -17,6 +17,7 @@
 <main>
 {% unless page.name == "index.md" %}<h2>{{ page.title }}</h2>{% endunless %}
 {% if page.groups %}{% include gallery.html %}{% endif %}
+{% if page.videos %}{% include videos.html %}{% endif %}
 {{ content }}
 {% if page.name == "contact.md" %}
 <form><p>Your Name<br><input type="text"></p><p>Your Email<br><input type="text"></p><p>Your Message<br><textarea rows="5"></textarea></p><p><input type="submit" value="Submit"></p></form>
