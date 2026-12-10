@@ -13,10 +13,6 @@ videos:
     link: https://www.youtube.com/watch?v=0XUsyfjtPCY
     image: assets/img/mv/0XUsyfjtPCY.jpg
     bts: ""
-  - title: "MODERN MAJOR CRIMINAL (Official Music Video VERTICAL)"
-    link: https://www.youtube.com/watch?v=bVI9p2jqsMk
-    image: assets/img/mv/bVI9p2jqsMk.jpg
-    bts: ""
   - title: "\"My Pronouns are SlyceAT3RF/In2Today\" (Official Music Video)"
     link: https://www.youtube.com/watch?v=wQ9PmWMp0Qg
     image: assets/img/mv/wQ9PmWMp0Qg.jpg
